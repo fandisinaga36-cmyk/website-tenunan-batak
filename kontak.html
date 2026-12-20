@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak | Ulos Tenunan Batak</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">ULOS BATAK</a>
+    <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="navbar">
+      <a href="index.html">Beranda</a><a href="tentang.html">Tentang</a><a href="jenis.html">Jenis Ulos</a><a href="proses.html">Proses</a><a href="budaya.html">Budaya</a><a href="galeri.html">Galeri</a><a class="active" href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-banner"><p class="eyebrow">Hubungi kami</p><h1>Kontak</h1><p>Kirim pertanyaan atau masukan mengenai informasi pada website ini.</p></section>
+    <section class="section contact-section">
+      <form class="contact-form">
+        <label for="nama">Nama</label><input id="nama" name="nama" type="text" required>
+        <label for="email">Email</label><input id="email" name="email" type="email" required>
+        <label for="pesan">Pesan</label><textarea id="pesan" name="pesan" rows="5" required></textarea>
+        <button class="button" type="submit">Kirim Pesan</button>
+        <p class="form-status" role="status"></p>
+      </form>
+      <p class="small-note">Formulir ini masih berupa demonstrasi di sisi browser dan belum mengirim data ke server.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><p>© 2026 Ulos Tenunan Batak.</p></footer>
+</body>
+</html>
