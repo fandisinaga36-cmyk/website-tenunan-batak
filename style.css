@@ -369,3 +369,38 @@ textarea {
 .menu-toggle {
   display: none;
 }
+.banner-utama {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  padding: 50px 8%;
+  background:
+    linear-gradient(rgba(20, 35, 28, 0.65), rgba(20, 35, 28, 0.65)),
+    url("images/ulos-utama.jpg") center/cover no-repeat;
+}
+
+.isi-banner {
+  max-width: 650px;
+  color: #ffffff;
+}
+
+.isi-banner h1 {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.isi-banner p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.tombol-banner {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #c5a46d;
+  color: #263b32;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
