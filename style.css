@@ -404,3 +404,31 @@ textarea {
   border-radius: 5px;
   font-weight: bold;
 }
+.pengenalan-ulos {
+  max-width: 950px;
+  margin: 55px auto;
+  padding: 35px;
+  text-align: center;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+.pengenalan-ulos h2 {
+  color: #263b32;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.pengenalan-ulos p {
+  color: #444444;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.pengenalan-ulos a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #8b3038;
+  font-weight: bold;
+  text-decoration: none;
+}
