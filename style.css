@@ -91,7 +91,7 @@ a {
   padding: 70px 9%;
   background:
     linear-gradient(90deg, rgba(20, 34, 57, 0.75), rgba(20, 34, 57, 0.35)),
-    url("assets/images/beranda/utama.jpg") center/cover no-repeat;
+    url("assets/images/beranda/utama.jpeg") center/cover no-repeat;
   color: white;
 }
 
