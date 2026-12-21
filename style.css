@@ -543,3 +543,38 @@ textarea {
     padding: 15px;
     text-align: center;
 }
+@media (max-width: 768px) {
+    .jenis-ulos {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .daftar-galeri {
+        grid-template-columns: 1fr;
+    }
+
+    .sejarah-ulos {
+        margin: 25px 15px;
+        padding: 20px;
+    }
+
+    .tahapan-menenun {
+        padding: 15px;
+    }
+
+    .galeri-ulos {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sejarah-ulos h2,
+    .galeri-ulos h2,
+    .tahapan-menenun h2 {
+        font-size: 22px;
+    }
+
+    .daftar-galeri img {
+        height: 200px;
+    }
+}
