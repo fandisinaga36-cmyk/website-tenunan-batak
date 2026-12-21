@@ -65,3 +65,31 @@ if (contactForm) {
     contactForm.reset();
   });
 }
+const formulirKontak = document.querySelector(".form-kontak");
+
+if (formulirKontak) {
+    formulirKontak.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const nama = formulirKontak.querySelector('[name="nama"]');
+        const email = formulirKontak.querySelector('[name="email"]');
+        const pesan = formulirKontak.querySelector('[name="pesan"]');
+
+        if (!nama || !email || !pesan) {
+            alert("Formulir belum memiliki kolom yang lengkap.");
+            return;
+        }
+
+        if (
+            nama.value.trim() === "" ||
+            email.value.trim() === "" ||
+            pesan.value.trim() === ""
+        ) {
+            alert("Silakan lengkapi semua kolom.");
+            return;
+        }
+
+        alert("Terima kasih, formulir berhasil diperiksa.");
+        formulirKontak.reset();
+    });
+}
