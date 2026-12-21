@@ -452,3 +452,33 @@ textarea {
     margin-bottom: 15px;
     text-align: justify;
 }
+.jenis-ulos {
+    max-width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.kartu-ulos {
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e5e0d6;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.kartu-ulos:hover {
+    transform: translateY(-5px);
+}
+
+.kartu-ulos h2 {
+    color: #8b3038;
+    margin-bottom: 15px;
+}
+
+.kartu-ulos p {
+    line-height: 1.7;
+    color: #444444;
+}
