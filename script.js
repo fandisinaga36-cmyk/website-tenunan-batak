@@ -4,6 +4,7 @@ const navbar = document.querySelector(".navbar");
 if (menuButton && navbar) {
   menuButton.addEventListener("click", () => {
     const isOpen = navbar.classList.toggle("open");
+
     menuButton.setAttribute("aria-expanded", String(isOpen));
     menuButton.setAttribute("aria-label", isOpen ? "Tutup menu" : "Buka menu");
   });
@@ -19,12 +20,20 @@ if (searchInput && searchableItems.length) {
     let visibleCount = 0;
 
     searchableItems.forEach((item) => {
-      const isMatch = item.textContent.toLocaleLowerCase("id").includes(keyword);
+      const isMatch = item.textContent
+        .toLocaleLowerCase("id")
+        .includes(keyword);
+
       item.hidden = !isMatch;
-      if (isMatch) visibleCount += 1;
+
+      if (isMatch) {
+        visibleCount += 1;
+      }
     });
 
-    if (emptyMessage) emptyMessage.hidden = visibleCount !== 0;
+    if (emptyMessage) {
+      emptyMessage.hidden = visibleCount !== 0;
+    }
   });
 }
 
@@ -45,9 +54,14 @@ document.querySelectorAll("[data-gallery-image]").forEach((button) => {
 });
 
 if (closeLightbox && lightbox) {
-  closeLightbox.addEventListener("click", () => lightbox.close());
+  closeLightbox.addEventListener("click", () => {
+    lightbox.close();
+  });
+
   lightbox.addEventListener("click", (event) => {
-    if (event.target === lightbox) lightbox.close();
+    if (event.target === lightbox) {
+      lightbox.close();
+    }
   });
 }
 
@@ -57,39 +71,17 @@ if (contactForm) {
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
-    if (!contactForm.reportValidity()) return;
+    if (!contactForm.reportValidity()) {
+      return;
+    }
 
     const status = contactForm.querySelector(".form-status");
-    if (status) status.textContent = "Terima kasih. Formulir contoh berhasil diperiksa di browser.";
+
+    if (status) {
+      status.textContent =
+        "Terima kasih. Formulir contoh berhasil diperiksa di browser.";
+    }
 
     contactForm.reset();
   });
-}
-const formulirKontak = document.querySelector(".form-kontak");
-
-if (formulirKontak) {
-    formulirKontak.addEventListener("submit", function (event) {
-        event.preventDefault();
-
-        const nama = formulirKontak.querySelector('[name="nama"]');
-        const email = formulirKontak.querySelector('[name="email"]');
-        const pesan = formulirKontak.querySelector('[name="pesan"]');
-
-        if (!nama || !email || !pesan) {
-            alert("Formulir belum memiliki kolom yang lengkap.");
-            return;
-        }
-
-        if (
-            nama.value.trim() === "" ||
-            email.value.trim() === "" ||
-            pesan.value.trim() === ""
-        ) {
-            alert("Silakan lengkapi semua kolom.");
-            return;
-        }
-
-        alert("Terima kasih, formulir berhasil diperiksa.");
-        formulirKontak.reset();
-    });
 }
